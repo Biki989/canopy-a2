@@ -1,0 +1,14 @@
+work/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.zip
+*.log
+.env*
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db
+runs/my-*/
+*-backups/
+*.kicad_prl

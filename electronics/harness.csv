@@ -1,0 +1,21 @@
+Link,From,To,Design review
+Primary power,4S pack positive and negative,Rated distribution and current monitor,Size protection wiring and connector for measured simultaneous loads
+Motor supply,Distribution,SpeedyBee BLS 55A ESC battery pads,Matched polarity. Keep supplied low ESR capacitor across ESC input
+Three phase,Four ESC output groups,Four EMAX ECO II 2207 2400 KV candidates,Actual propeller load unknown
+Flight power,Compatible analog Pixhawk power module,6C Mini POWER1,Use matched cable and verify 5V outputs current and voltage scales
+ESC control,6C Mini motor outputs and signal ground,ESC signals and ground only,Verify output bank pin order protocol and levels. Do not reuse the A1 FC harness directly
+Radio power,TELEM1 pin 1 +5V and pin 6 ground,RP1 V2 power and ground,Conditional on spare port and compatible CRSF firmware
+Radio inbound,RP1 TX,TELEM1 pin 3 RX,Verify logic high and low levels
+Radio outbound,TELEM1 pin 2 TX,RP1 RX,Keep receiver loss response independent of companion
+Flow,6C Mini CAN1,H-Flow DroneCAN,Matched 4-pin cable. Verify termination current orientation and field of view
+Payload supply,Protected 4S branch via separate fuse,Pololu D24V50F5 input plus ground,Confirm derating transient headroom and fuse breaking rating
+Pi supply,Regulated payload 5V plus ground,Pi 4B USB-C power input,Use compliant source and lead. Check under load
+Camera,Pi CSI,Camera Module 3 standard,Standard 15-contact ribbon replaces A1 Zero cable
+Lidar,Pi USB,SLAMTEC C1 vendor USB adapter then scanner,Check USB startup current voltage and ripple at scanner. No duplicate 5V feed
+Sensor,Pi header physical 6 / 3 / 5 / 1,Sense A1 J1.1 / 2 / 3 / 4,GND SDA SCL 3V3. Sensor remains a separate board
+Pi UART outbound,Pi physical 8 GPIO14 TX,Link A2 J1.1,R1 to LK1 left pad. LK1 omitted
+Pi UART inbound,Pi physical 10 GPIO15 RX,Link A2 J1.2,R2 to LK2 left pad. LK2 omitted
+Pi ground,Pi physical 6 ground,Link A2 J1.3,Tied to J2.3. Plan return routing with other grounds
+TELEM2 inbound,Link A2 J2.1,TELEM2 pin 3 RX,Terminates at LK1 right pad
+TELEM2 outbound,TELEM2 pin 2 TX,Link A2 J2.2,Terminates at LK2 right pad
+TELEM2 ground,TELEM2 pin 6 ground,Link A2 J2.3,TELEM2 pins 1 4 and 5 left unused. No VCC

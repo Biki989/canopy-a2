@@ -1,0 +1,24 @@
+{
+  "mean": [
+    0.3116437532558342,
+    0.012653266059027776,
+    0.034986344895168414
+  ],
+  "std": [
+    0.26088244421817836,
+    0.01760138266848338,
+    0.03244954716467521
+  ],
+  "weights": [
+    2.364689977881908,
+    2.2330560394224976,
+    1.7559515054928152
+  ],
+  "bias": 1.5352420177739174,
+  "features": [
+    "mask disagreement",
+    "absolute green fraction difference",
+    "normalised centroid shift"
+  ],
+  "provenance": "synthetic single-ellipse pairs v1, 600 samples, seed 23"
+}

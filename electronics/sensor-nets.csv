@@ -1,0 +1,5 @@
+net,Pi physical pin,connections
+GND,6,"J1.1, U1.4, C1.1"
+SDA,3,"J1.2, U1.1"
+SCL,5,"J1.3, U1.2"
+3V3,1,"J1.4, U1.3, C1.2"

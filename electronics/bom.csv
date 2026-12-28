@@ -1,0 +1,20 @@
+Ref,Qty,Candidate,Status
+FC,1,Holybro Pixhawk 6C Mini Model A current,Replaces A1 F405. Verify firmware and interconnect
+OF,1,Holybro H-Flow DroneCAN,New downward flow and range
+L1,1,SLAMTEC RPLIDAR C1 development kit with vendor USB adapter,New horizontal scanner
+SBC,1,Raspberry Pi 4 Model B 4 GB,Replaces Zero 2 W with active cooling requirements to be determined
+CAM,1,Raspberry Pi Camera Module 3 standard and 15-pin CSI cable,Retain camera. Change ribbon
+RX,1,RadioMaster RP1 V2,Confirm CRSF port firmware and fallback manual transmitter
+ESC,1,SpeedyBee BLS 55A 4-in-1 with supplied filter capacitor,Custom signal harness required. Voltage and protocol verification pending
+M,4,EMAX ECO II 2207 2400 KV,4S candidate. Measure current and lift first
+PR,2 pairs,Commercial 5 inch propeller pairs,Geometry is illustrative. Load compatibility unknown
+BT,1,4S 2.2 Ah target,Confirm pack fit maximum current and balance
+PM,1,Pixhawk compatible analog power module,Exact part and high-current rating unresolved
+REG,1,Pololu D24V50F5 5V payload regulator,Check transient and USB margins in enclosure
+FUSES,1 set,DC protection and distribution,Select to actual measured fault and load conditions
+LINK,1,Link A2 34 x 20 mm 2-layer FR4,Custom design review only
+LINK.R1/R2,2,330 ohm 0603 1 percent,Series data resistors
+LINK.LK1/LK2,0,0 ohm 0603 lands,DNP. Both UART links unpopulated
+LINK.J1/J2,2,Three-wire solder leads 4 mm pitch,Separate labeled pigtails. No power rail
+A1,1,Sense A1 with SHT40-AD1B-R2 and 100nF 0603,Retain prior circuit in nose
+OTHER,1 set,microSD harnesses compliant USB-C power connection chassis guards and mounts,Mechanical and electrical details pending
